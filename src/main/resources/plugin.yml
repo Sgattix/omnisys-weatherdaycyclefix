@@ -1,0 +1,8 @@
+name: OmnisysWeatherDayFix
+version: '${project.version}'
+main: it.omnisys.plugin.omnisysweatherdayfix.OmnisysWeatherDayFix
+api-version: 1.16
+load: STARTUP
+authors: [ Sgattix ]
+description: A simple WeatherCycle and WeatherCycle fix
+website: mc.omnicraft.it
